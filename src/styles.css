@@ -1,0 +1,65 @@
+:root {
+  /* make glass background very transparent so background image shows through */
+  --glass-bg: rgba(255,255,255,0.04);
+}
+*{box-sizing:border-box; font-family: Inter, system-ui, Arial, sans-serif;}
+html,body,#root{height:100%; margin:0;}
+
+.bg-container{
+  background-image: url('./assets/db8ef06167f8314b2ed79b95d5621eed.jpg');
+  width: 100vw;
+  height: 100vh;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Transparent / glassy login box centered */
+.login-box{
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(6px);
+}
+
+.login-box h2{margin:0 0 6px 0; text-align:center;}
+.login-box input{
+  padding:10px;
+  border-radius:8px;
+  border:1px solid rgba(0,0,0,0.12);
+  outline:none;
+}
+
+.login-box button{
+  padding:10px;
+  border-radius:8px;
+  border:none;
+  cursor:pointer;
+  font-weight:600;
+}
+
+/* Modal popup (overlay) */
+.modal-popup{
+  position:fixed;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: rgba(0,0,0,0.35);
+}
+
+.modal-box{
+  background:white;
+  padding:18px 22px;
+  border-radius:8px;
+  font-weight:700;
+}
+
+.center-page{
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(0,0,0,0.02));
+}
+
+.center-page h1{font-size:28px;}
